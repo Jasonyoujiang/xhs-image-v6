@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书图文教程V6"
+  short_description: "从本地视频按顺序生成字幕、文案、关键帧、封面、美食展示、步骤图和成品图。"
+  default_prompt: "将当前文件夹中的视频按xhs-image-v6流程生成小红书图文教程包，所有文件保存到对应文件夹。"
